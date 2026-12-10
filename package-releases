@@ -76,7 +76,7 @@ gardenlinux/package-libxml-parser-perl 2.47-1gl0+bp1877
 gardenlinux/package-libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u2gl0+bp1877
 gardenlinux/package-libxs-parse-keyword-perl 0.48-2gl0+bp1877
 gardenlinux/package-libyang2 null
-gardenlinux/package-linux 6.12.119-1gl15+bp1877
+gardenlinux/package-linux 6.12.98-1gl13+bp1877
 gardenlinux/package-metalbond 0.2.0-0gardenlinux0
 gardenlinux/package-neofetch null
 gardenlinux/package-net-snmp 5.9.4+dfsg-2gl0
@@ -85,7 +85,7 @@ gardenlinux/package-onmetal-image 0.1.1-0gardenlinux0
 gardenlinux/package-open-vm-tools 13.0.5-1gl0+bp1877
 gardenlinux/package-openssh 10.6p1-1gl0+bp1877
 gardenlinux/package-openssl 3.5.5-1gl57+bp1877
-gardenlinux/package-openssl 3.5.5-1gl58+bp1877
+gardenlinux/package-openssl 3.5.10-1gl59+bp1877
 gardenlinux/package-oras 1.2.0-0gardenlinux0
 gardenlinux/package-ostree null
 gardenlinux/package-pam 1.7.0-5gl0
@@ -139,6 +139,6 @@ gardenlinux/bp-package-samba 4.22.8+dfsg-0+deb13u1gl0+bp1877
 gardenlinux/bp-package-sqlite3 3.46.1-9gl0+bp1877
 gardenlinux/bp-package-sudo 1.9.17p2-7gl0+bp1877
 gardenlinux/bp-package-unbound 1.26.1-1gl0+bp1877
-gardenlinux/bp-package-util-linux 2.42.4-1gl0+bp1877
+gardenlinux/bp-package-util-linux 2.42.4-1gl1+bp1877
 gardenlinux/bp-package-vim 9.2.0858-1gl0+bp1877
 gardenlinux/bp-package-wget 1.25.0-3gl0+bp1877
