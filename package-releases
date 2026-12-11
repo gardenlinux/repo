@@ -14,7 +14,7 @@ gardenlinux/package-cyrus-sasl2 2.1.28+dfsg1-9gl0
 gardenlinux/package-datefudge 1.26gardenlinux0
 gardenlinux/package-deborphan 1.7.35gardenlinux0
 gardenlinux/package-docker-machine 0.16.2+gitlab.23-0gardenlinux0
-gardenlinux/package-dracut 106-6gl3+bp1877
+gardenlinux/package-dracut 113-5gl0+bp1877
 gardenlinux/package-efitools null
 gardenlinux/package-expat 2.9.0-1gl0+bp1877
 gardenlinux/package-fail2ban 1.1.0-4gardenlinux0
