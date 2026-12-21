@@ -102,7 +102,7 @@ gardenlinux/package-libxml-parser-perl null
 gardenlinux/package-libxml2 2.15.4+dfsg-1gl0
 gardenlinux/package-libxs-parse-keyword-perl null
 gardenlinux/package-libyang2 null
-gardenlinux/package-linux 6.18.68-1gl0
+gardenlinux/package-linux 6.18.70-1gl0+hana
 gardenlinux/package-metalbond 0.2.0-0gardenlinux0
 gardenlinux/package-neofetch null
 gardenlinux/package-net-snmp null
