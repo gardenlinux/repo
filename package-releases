@@ -73,7 +73,7 @@ gardenlinux/package-libxml-parser-perl 2.47-1gl0+bp2150
 gardenlinux/package-libxml-libxml-perl 2.0207+dfsg+really+2.0134-7gl0+bp2150
 gardenlinux/package-libxml2 2.15.4+dfsg-1gl0+bp2150
 gardenlinux/package-libyang2 null
-gardenlinux/package-linux 6.18.68-1gl0+bp2150
+gardenlinux/package-linux 6.18.70-1gl0+bp2150
 gardenlinux/package-metalbond 0.2.0-0gardenlinux0
 gardenlinux/package-neofetch null
 gardenlinux/package-nghttp2 1.70.0-1gl0+bp2150
@@ -112,7 +112,7 @@ gardenlinux/package-xz-utils 5.8.3-1gl0+bp2150
 gardenlinux/package-zero-copy-initrd 0.1-1gl0
 gardenlinux/package-zlib 1.3.dfsg+really1.3.2-3gl0+bp2150
 gardenlinux/bp-package-ada-url 3.4.4-1gl0+bp2150
-gardenlinux/bp-package-brotli 1.2.0-4.1gl0+bp2150
+gardenlinux/bp-package-brotli 1.2.1-1gl0+bp2150
 gardenlinux/bp-package-glibc 2.42-17gl2+bp2150
 gardenlinux/bp-package-golang-github-azure-sdk-for-go 68.0.0+git20231220.f497335+dfsg1-5gl2+bp2150
 gardenlinux/bp-package-golang-defaults 1.26gl0+bp2150
